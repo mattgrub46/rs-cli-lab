@@ -1,0 +1,8 @@
+# rs-cli-lab (mattgrub46) local ignores
+target/
+*.log
+.DS_Store
+coverage/
+.pytest_cache/
+*.swo
+Thumbs.db
